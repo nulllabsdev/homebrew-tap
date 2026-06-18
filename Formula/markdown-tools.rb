@@ -1,30 +1,30 @@
 class MarkdownTools < Formula
   desc "Markdown format-management tools implemented in Go and Rust"
   homepage "https://github.com/nulllabsdev/markdown-tools"
-  version "0.2.0-rc1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nulllabsdev/markdown-tools/releases/download/v0.2.0-rc1/markdown-tools_v0.2.0-rc1_darwin_arm64.tar.gz"
-      sha256 "a3aebc314a3596f0e3af1c44b947b62d9550ac72c22a10f01eb40edb2f08c796"
+      url "https://github.com/nulllabsdev/markdown-tools/releases/download/v0.2.2/markdown-tools_v0.2.2_darwin_arm64.tar.gz"
+      sha256 "7d994a89d4553cb77b2c36f204a866eb73f520fc2425105e3086a1562f0c64cd"
     end
 
     on_intel do
-      url "https://github.com/nulllabsdev/markdown-tools/releases/download/v0.2.0-rc1/markdown-tools_v0.2.0-rc1_darwin_amd64.tar.gz"
-      sha256 "f72a61c338ce1b19bdc3e90e7cdbe79a66cb6a67f25e54709e15085ce78a5e09"
+      url "https://github.com/nulllabsdev/markdown-tools/releases/download/v0.2.2/markdown-tools_v0.2.2_darwin_amd64.tar.gz"
+      sha256 "6cb6cd7e84163575b8cb01c69bafaf9959c54727c542d7fec45fc8de8cfdb922"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nulllabsdev/markdown-tools/releases/download/v0.2.0-rc1/markdown-tools_v0.2.0-rc1_linux_arm64.tar.gz"
-      sha256 "dd6a593b498b337bea9f402cf6bf676a410ef4b7fa3d8e2ac9e238011537d365"
+      url "https://github.com/nulllabsdev/markdown-tools/releases/download/v0.2.2/markdown-tools_v0.2.2_linux_arm64.tar.gz"
+      sha256 "05dd2ec525521e238f1d7eab660345fd065b3b6e06ab86832a709a3ea7866cd8"
     end
 
     on_intel do
-      url "https://github.com/nulllabsdev/markdown-tools/releases/download/v0.2.0-rc1/markdown-tools_v0.2.0-rc1_linux_amd64.tar.gz"
-      sha256 "80b0679eefeadaa7cbeabb34697ddf8615130ffa82e6816bf8708382fbae0271"
+      url "https://github.com/nulllabsdev/markdown-tools/releases/download/v0.2.2/markdown-tools_v0.2.2_linux_amd64.tar.gz"
+      sha256 "fe706e18addff340e1d408145bd8eb9f462604170867531ca50dbc70f764a4ad"
     end
   end
 
